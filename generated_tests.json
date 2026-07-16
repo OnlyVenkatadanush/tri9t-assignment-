@@ -1,0 +1,84 @@
+[
+  {
+    "generation_id": "0324c6fa-5c55-4d7d-b227-146cb9882efe",
+    "selection_id": "61c6ff2c-548e-40c0-841f-9333db3895cf",
+    "version_id": "v1",
+    "node_ids": [
+      "v1_1.1"
+    ],
+    "content_hashes": {
+      "v1_1.1": "95bde66034aa38be3bb8e4d5d403f80f0ed21175920f641346666a3ddadbcf7e"
+    },
+    "generated_tests": [
+      {
+        "title": "Verify correct operation of 1.1 Intended Use",
+        "steps": [
+          "Check that the power source is correctly connected.",
+          "Power on the device and select the appropriate user profile.",
+          "Verify that the system performs a startup check and displays no errors."
+        ],
+        "expected_result": "The device powers on successfully and displays the home interface."
+      },
+      {
+        "title": "Validate specification compliance for 1.1 Intended Use",
+        "steps": [
+          "Trigger a measurement sequence under simulated conditions.",
+          "Observe the cuff inflation pressure increment behaviour.",
+          "Ensure the inflation does not exceed maximum safety thresholds."
+        ],
+        "expected_result": "Cuff inflates smoothly and limits itself according to specifications."
+      },
+      {
+        "title": "Validate safety and emergency deflation trigger",
+        "steps": [
+          "Simulate an overpressure condition exceeding 299 mmHg.",
+          "Verify that the emergency deflation valve opens within the safety window.",
+          "Verify that the display shows the corresponding safety error code."
+        ],
+        "expected_result": "The cuff deflates instantly (within 2 seconds) and displays safety alarm code E3."
+      }
+    ],
+    "timestamp": "2026-07-16T11:34:06.534947"
+  },
+  {
+    "generation_id": "ca42ce64-add7-48fd-9072-069648909d86",
+    "selection_id": "bc05eeea-b438-404b-a8d8-a058d301f8ec",
+    "version_id": "v1",
+    "node_ids": [
+      "v1_1.1"
+    ],
+    "content_hashes": {
+      "v1_1.1": "95bde66034aa38be3bb8e4d5d403f80f0ed21175920f641346666a3ddadbcf7e"
+    },
+    "generated_tests": [
+      {
+        "title": "Verify correct operation of 1.1 Intended Use",
+        "steps": [
+          "Check that the power source is correctly connected.",
+          "Power on the device and select the appropriate user profile.",
+          "Verify that the system performs a startup check and displays no errors."
+        ],
+        "expected_result": "The device powers on successfully and displays the home interface."
+      },
+      {
+        "title": "Validate specification compliance for 1.1 Intended Use",
+        "steps": [
+          "Trigger a measurement sequence under simulated conditions.",
+          "Observe the cuff inflation pressure increment behaviour.",
+          "Ensure the inflation does not exceed maximum safety thresholds."
+        ],
+        "expected_result": "Cuff inflates smoothly and limits itself according to specifications."
+      },
+      {
+        "title": "Validate safety and emergency deflation trigger",
+        "steps": [
+          "Simulate an overpressure condition exceeding 299 mmHg.",
+          "Verify that the emergency deflation valve opens within the safety window.",
+          "Verify that the display shows the corresponding safety error code."
+        ],
+        "expected_result": "The cuff deflates instantly (within 2 seconds) and displays safety alarm code E3."
+      }
+    ],
+    "timestamp": "2026-07-16T11:35:18.651657"
+  }
+]
